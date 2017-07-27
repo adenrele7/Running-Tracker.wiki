@@ -22,13 +22,13 @@ Welcome to the Running-Tracker wiki!
 ### App Design
 
 #### Objective
-The goal of this app 
+The goal of this app is to help runners keep track of their workouts.
 
 #### Audience
 This app is for people who run.
 
 #### Experience
-[how will your users interact with this app?]
+This app will runners who want to improve their running times keep track of their progress. 
 
 [Back to top ^](#)
 
@@ -37,16 +37,20 @@ This app is for people who run.
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+
+Home Screen 
+Log Screen
 
 #### External services
 * [list which APIs or external services will your app use?]
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+
 * View Controllers
-  * [list all view controllers you will need]
+Home Screen 
+Running Logs
+
 * Other Classes
   * [list any other classes you will need]
 
@@ -62,14 +66,15 @@ This app is for people who run.
 
 #### Week 1
 _planning your app_
-* [goals for the week]
+*Design the interface of app
+*
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Coding and adding functionality to the app 
 
 #### Week 3
-* [goals for the week]
+* Creating the database for the app
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
